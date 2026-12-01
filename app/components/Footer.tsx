@@ -7,6 +7,9 @@ export default function Footer() {
           <span className="text-muted"> · Sweat together</span>
         </div>
         <div className="flex items-center gap-8 text-muted">
+          <a href="/support" className="hover:text-ink transition">
+            Support
+          </a>
           <a href="/privacy" className="hover:text-ink transition">
             Privacy Policy
           </a>
